@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>H&amp;M Customer Segmentation | Trisha Komitla</title>
+  <meta name="description" content="We analyzed 31.8M H&amp;M purchases and found that 38% of customers drive 83% of value, then built a campaign around them.">
+  <meta name="theme-color" content="#f4eee6">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body class="page-case">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="target" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="46" cy="54" r="36"/><circle cx="46" cy="54" r="20"/><circle cx="46" cy="54" r="5" fill="currentColor"/><path d="M46 54L88 12"/><path d="M76 8L88 12L92 24"/></g></symbol>
+  <symbol id="leaf" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 82C14 44 40 16 86 14C86 58 62 86 20 82Z"/><path d="M20 82C38 62 54 48 70 34"/></g></symbol>
+  <symbol id="flask" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M38 8H62"/><path d="M42 8V38L18 82C15 88 19 94 26 94H74C81 94 85 88 82 82L58 38V8"/><path d="M28 66H72"/></g></symbol>
+  <symbol id="paw" viewBox="0 0 100 100"><g fill="currentColor"><ellipse cx="50" cy="66" rx="20" ry="17"/><ellipse cx="24" cy="44" rx="9" ry="12"/><ellipse cx="40" cy="26" rx="9" ry="12"/><ellipse cx="60" cy="26" rx="9" ry="12"/><ellipse cx="76" cy="44" rx="9" ry="12"/></g></symbol>
+  <symbol id="music" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M38 74V20L80 12V64"/><circle cx="28" cy="74" r="11" fill="currentColor"/><circle cx="70" cy="64" r="11" fill="currentColor"/></g></symbol>
+  <symbol id="dumbbell" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"><path d="M30 50H70"/><path d="M22 34V66"/><path d="M12 40V60"/><path d="M78 34V66"/><path d="M88 40V60"/></g></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<div class="progress" aria-hidden="true"></div>
+<nav class="nav">
+  <a class="logo" href="index.html" aria-label="Trisha Komitla, home">Trisha<span>.Kom</span></a>
+  <ul>
+    <li><a href="index.html#work">Work</a></li>
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="assets/resume.pdf" target="_blank" rel="noopener">Résumé</a></li>
+  </ul>
+  <a class="nav-cta magnetic" href="index.html#contact">Let's talk</a>
+</nav>
+
+<main class="case">
+  <header class="case-hero">
+    <div class="case-tools">
+      <a class="crumb" href="index.html#work">← All work</a>
+      <button class="tldr-btn" aria-pressed="false" aria-controls="pitch"><span class="tldr-on">TL;DR</span><span class="tldr-off">Read the full case</span><i aria-hidden="true"></i></button>
+    </div>
+    <p class="meta">Marketing analytics · MKT 566 </p>
+    <h1 class="reveal">H&amp;M Customer Segmentation</h1>
+    <p class="case-lede reveal">H&amp;M's profit was up but its sales weren't. We used real transaction data to find the customers who matter most, and how to grow them.</p>
+  </header>
+  <section class="pitch" id="pitch" aria-label="The 60-second pitch" hidden>
+    <p class="pitch-label">The 60-second pitch</p>
+    <ol class="pitch-list"><li class="pitch-row"><span class="pitch-k">The problem</span><span class="pitch-v">H&amp;M's profit was up from cost cuts, but its sales were flat.</span></li><li class="pitch-row"><span class="pitch-k">The insight</span><span class="pitch-v">38% of customers drive 83% of value, and they shop in very different ways.</span></li><li class="pitch-row"><span class="pitch-k">The big idea</span><span class="pitch-v">Two tracks: Style Moments for top spenders online, Everyday Moments for Regulars in store.</span></li><li class="pitch-row"><span class="pitch-k">The result</span><span class="pitch-v"><strong>A clear keep-and-grow plan</strong> built on 31.8M transactions, with a test for each track.</span></li><li class="pitch-row"><span class="pitch-k">My role</span><span class="pitch-v">Analyst: segmentation and strategy.</span></li></ol>
+  </section>
+  <div class="case-full">
+  <div class="case-cover reveal"><div class="cover t-dark"><img src="assets/brand/hm.jpg" alt="A clothing rail in a bright fashion store"></div></div>
+  <div class="case-info">
+    <dl class="facts reveal"><div><dt>My role</dt><dd>Analyst: segmentation &amp; strategy</dd></div><div><dt>Team</dt><dd>7 students</dd></div><div><dt>Course</dt><dd>MKT 566, USC Marshall</dd></div><div><dt>Tools</dt><dd>R, clustering, regression</dd></div></dl>
+    <div class="stats"><div class="stat reveal"><strong class="count">38% → 83%</strong><span>38% of customers drive 83% of purchase value</span></div><div class="stat reveal"><strong class="count">31.8M</strong><span>transactions analyzed</span></div><div class="stat reveal"><strong class="count">4</strong><span>customer segments</span></div></div>
+    <p class="source">Source: our analysis of the public H&amp;M dataset on Kaggle.</p>
+  </div>
+  <div class="case-body">
+    <aside class="toc"><p>On this page</p><ul><li><a href="#context">Context</a></li><li><a href="#my-role">My role</a></li><li><a href="#goal">Goal</a></li><li><a href="#target-audience">Target audience</a></li><li><a href="#strategy">Strategy</a></li><li><a href="#execution">Execution</a></li><li><a href="#results">Results</a></li><li><a href="#learnings">Learnings</a></li></ul></aside>
+    <div class="case-sections">
+
+    <section class="block reveal" id="context">
+      <h2><small>01</small>Context</h2>
+      <div class="block-body">
+      <p>H&amp;M, the global fashion retailer, grew profit by cutting costs while sales stayed flat. Cost cuts can't drive growth forever, so where should marketing money go?</p>
+      </div>
+    </section>
+
+    <section class="block reveal" id="my-role">
+      <h2><small>02</small>My role</h2>
+      <div class="block-body">
+      <p>I worked on the customer segmentation in R and helped turn the findings into our campaign recommendation.</p>
+      </div>
+    </section>
+
+    <section class="block reveal" id="goal">
+      <h2><small>03</small>Goal</h2>
+      <div class="block-body">
+      <p>Give H&amp;M a clear answer: which customers to invest in, and through which products and channels.</p>
+      </div>
+    </section>
+
+    <section class="block reveal" id="target-audience">
+      <h2><small>04</small>Target audience</h2>
+      <div class="block-body">
+      <p>Our report was for <strong>H&amp;M's marketing leaders</strong>. The campaign targeted two groups we found: <strong>loyal top spenders</strong> and <strong>Regulars</strong>.</p>
+      </div>
+    </section>
+
+    <section class="block reveal" id="strategy">
+      <h2><small>05</small>Strategy</h2>
+      <div class="block-body">
+      <p>We grouped customers by how recently, how often and how much they buy, then compared <em>what</em> and <em>where</em> each group shops, using behavior we hadn't used to build the groups.</p>
+      <div class="callout"><small>The insight</small><p>Top spenders shop mostly online for statement pieces. Regulars shop in store for everyday basics. Same brand, two very different journeys.</p></div>
+      </div>
+    </section>
+
+    <section class="block reveal" id="execution">
+      <h2><small>06</small>Execution</h2>
+      <div class="block-body">
+      <div class="cards"><div class="tilt"><small>Retain</small><h4>Style Moments</h4><p>A curated online edit for loyal top spenders.</p></div><div class="tilt"><small>Grow</small><h4>Everyday Moments</h4><p>An essentials edit for Regulars, online and in store.</p></div></div>
+      </div>
+    </section>
+
+    <section class="block reveal" id="results">
+      <h2><small>07</small>Results</h2>
+      <div class="block-body">
+      <p>A clear plan for H&amp;M: <strong>keep</strong> top spenders, <strong>grow</strong> Regulars, and skip expensive win-backs for one-time buyers. Each track comes with a test to prove the lift before scaling.</p>
+      <figure class="chart reveal"><figcaption>Share of purchase value by segment</figcaption><div class="bar"><span class="bar-label">Loyal top spenders (10.3% of customers)</span><span class="bar-track"><span class="bar-fill b-a" style="--w:49.8%"></span></span><b>49.8%</b></div><div class="bar"><span class="bar-label">Regulars (28.0% of customers)</span><span class="bar-track"><span class="bar-fill b-b" style="--w:33.5%"></span></span><b>33.5%</b></div><div class="bar"><span class="bar-label">Recent occasional (34.4% of customers)</span><span class="bar-track"><span class="bar-fill b-c" style="--w:10.0%"></span></span><b>10.0%</b></div><div class="bar"><span class="bar-label">Inactive one-time (27.3% of customers)</span><span class="bar-track"><span class="bar-fill b-c" style="--w:6.7%"></span></span><b>6.7%</b></div><p class="chart-note">Source: our analysis of the public H&amp;M dataset on Kaggle.</p></figure>
+      </div>
+    </section>
+
+    <section class="block reveal" id="learnings">
+      <h2><small>08</small>Learnings</h2>
+      <div class="block-body">
+      <div class="two"><div><h4>What I'd repeat</h4><p>Basing advice on behavior we didn't use to build the groups.</p></div><div><h4>What I'd improve</h4><p>Rebuild the segments on current data and add profit, not just spend.</p></div></div>
+      </div>
+    </section>
+    </div>
+  </div>
+  </div>
+
+  <a class="next" href="earthmeal.html">
+    <div><small>Next project</small><strong>Earthmeal Earth Day</strong></div>
+    <div class="next-img t-maroon"><img src="assets/brand/earthmeal.jpg" alt="The grab some earth Earth Day pop-up with veggie quiz, plant station and build-your-own Earthmeal bar" loading="lazy"></div>
+    <span class="next-arrow"><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></span>
+  </a>
+</main>
+
+<footer>
+  <span>© 2026 Trisha Komitla</span>
+  <div class="links">
+    <a href="mailto:komitla@usc.edu">Email</a>
+    <a href="https://www.linkedin.com/in/trishakomitla/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="assets/resume.pdf" target="_blank" rel="noopener">Résumé</a>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

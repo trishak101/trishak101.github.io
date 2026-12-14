@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trisha Komitla | Marketing Portfolio</title>
+  <meta name="description" content="Marketing portfolio of Trisha Komitla, MS Marketing Analytics student at USC Marshall: case studies in strategy, analytics and campaign planning.">
+  <meta name="theme-color" content="#f4eee6">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body class="page-home">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="target" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="46" cy="54" r="36"/><circle cx="46" cy="54" r="20"/><circle cx="46" cy="54" r="5" fill="currentColor"/><path d="M46 54L88 12"/><path d="M76 8L88 12L92 24"/></g></symbol>
+  <symbol id="leaf" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 82C14 44 40 16 86 14C86 58 62 86 20 82Z"/><path d="M20 82C38 62 54 48 70 34"/></g></symbol>
+  <symbol id="flask" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M38 8H62"/><path d="M42 8V38L18 82C15 88 19 94 26 94H74C81 94 85 88 82 82L58 38V8"/><path d="M28 66H72"/></g></symbol>
+  <symbol id="paw" viewBox="0 0 100 100"><g fill="currentColor"><ellipse cx="50" cy="66" rx="20" ry="17"/><ellipse cx="24" cy="44" rx="9" ry="12"/><ellipse cx="40" cy="26" rx="9" ry="12"/><ellipse cx="60" cy="26" rx="9" ry="12"/><ellipse cx="76" cy="44" rx="9" ry="12"/></g></symbol>
+  <symbol id="music" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M38 74V20L80 12V64"/><circle cx="28" cy="74" r="11" fill="currentColor"/><circle cx="70" cy="64" r="11" fill="currentColor"/></g></symbol>
+  <symbol id="dumbbell" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"><path d="M30 50H70"/><path d="M22 34V66"/><path d="M12 40V60"/><path d="M78 34V66"/><path d="M88 40V60"/></g></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<div class="progress" aria-hidden="true"></div>
+<nav class="nav">
+  <a class="logo" href="index.html" aria-label="Trisha Komitla, home">Trisha<span>.Kom</span></a>
+  <ul>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="assets/resume.pdf" target="_blank" rel="noopener">Résumé</a></li>
+  </ul>
+  <a class="nav-cta magnetic" href="#contact">Let's talk</a>
+</nav>
+
+<header class="intro" id="top">
+  <div class="aurora" aria-hidden="true"><span class="glow g1"></span><span class="glow g2"></span><span class="glow g3"></span></div>
+  <p class="status"><span class="dot"></span>MS Marketing Analytics · USC Marshall</p>
+  <h1 class="name" aria-label="Trisha Komitla"><span class="ln">Trisha</span><span class="ln">Komitla</span></h1>
+  <p class="intro-sub">Marketing strategist, engineer by training. I find the insight in the data, then build the campaign around it.</p>
+  <div class="actions">
+    <a class="btn btn-primary magnetic" href="#work">See my work <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="btn btn-outline-light" href="#about">More about me</a>
+  </div>
+  <span class="scroll-hint" aria-hidden="true">Scroll</span>
+</header>
+
+<main>
+<section class="about" id="about">
+  <div class="about-head reveal">
+    <span class="eyebrow">About me</span>
+    <h2>A little more about <em>me</em>.</h2>
+  </div>
+  <div class="bento">
+    <article class="tile tile-story tilt reveal">
+      <h3>Nice to meet you.</h3>
+      <p>I'm the co-founder of <strong>Caramelo Studio</strong>, and I love building things from scratch: an idea, a plan, a brand people care about.</p>
+      <p>I'm an all-rounder. An engineering degree gave me the technical side, and my master's in marketing added the business side. So I can dig into the data, and I can turn it into a story people care about.</p>
+    </article>
+    <article class="tile tile-mix tilt reveal">
+      <small>The mix</small>
+      <p><b>Engineering</b><i>+</i><b>Marketing</b></p>
+      <span>Technical depth, business sense.</span>
+    </article>
+    <article class="tile tile-off tilt reveal">
+      <small>Off the clock</small>
+      <div class="hobbies"><span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#music"/></svg>Dancing</span><span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#dumbbell"/></svg>Gym</span><span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#paw"/></svg>Dog rescue</span></div>
+    </article>
+    <article class="tile tile-how reveal">
+      <small>How I work</small>
+      <div class="how">
+        <div><b>01</b><h4>Start with one person</h4><p>Every plan begins with a real customer: a student, a commuter, a first-time buyer.</p></div>
+        <div><b>02</b><h4>Let them decide</h4><p>When I can, I test the idea with the audience before I pitch it.</p></div>
+        <div><b>03</b><h4>Measure what matters</h4><p>Relationships, not just reach: repeat visits, shares and sign-ups.</p></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="vel" aria-label="Highlights">
+  <div class="vel-line" data-dir="1"><span>1st place · Fluo ✦ Finalist · Archer ✦ Pitched at Google Dublin ✦ Co-founder · Caramelo Studio ✦</span><span aria-hidden="true">1st place · Fluo ✦ Finalist · Archer ✦ Pitched at Google Dublin ✦ Co-founder · Caramelo Studio ✦</span></div>
+  <div class="vel-line outline" data-dir="-1" aria-hidden="true"><span>Engineer by training · Marketer by heart ·</span><span>Engineer by training · Marketer by heart ·</span></div>
+</section>
+
+<section class="work" id="work">
+  <div class="hz-track">
+    <div class="hz-intro">
+      <span class="eyebrow">Selected work</span>
+      <h2>Five projects, five <em>skills</em>.</h2>
+      <p>Strongest first. Each one is a full case study: context, my role, strategy, results and what I learned.</p>
+      <span class="hz-hint">Keep scrolling <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></span>
+    </div>
+    <a class="pcard" href="fluo.html">
+      <div class="pcard-img t-maroon fit-contain"><img src="assets/brand/fluo.png" alt="Pocket Pilot app alerts: free food nearby, money stashed, squad rewards unlocked"></div>
+      <span class="pcard-cap">
+        <span class="pcard-top"><span class="pcard-n">01</span><span class="pill-award">1st place</span></span>
+        <span class="pcard-name">Fluo × Pocket Pilot</span>
+        <span class="pcard-skill">Launch strategy &amp; student research</span>
+        <span class="pcard-go">View case study <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+    <a class="pcard" href="archer.html">
+      <div class="pcard-img t-dark fit-wide"><img src="assets/brand/archer.jpg" alt="Archer Midnight electric air taxi at sunset"></div>
+      <span class="pcard-cap">
+        <span class="pcard-top"><span class="pcard-n">02</span><span class="pill-award">Finalist</span></span>
+        <span class="pcard-name">Archer Aviation × LA28</span>
+        <span class="pcard-skill">Integrated campaign &amp; experiential</span>
+        <span class="pcard-go">View case study <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+    <a class="pcard" href="golde.html">
+      <div class="pcard-img t-dark"><img src="assets/brand/golde.jpg" alt="An iced matcha latte served on a wooden tray" style="object-position:center 58%"></div>
+      <span class="pcard-cap">
+        <span class="pcard-top"><span class="pcard-n">03</span><span class="pill-award">Pitched at Google Dublin</span></span>
+        <span class="pcard-name">Golde: Your Home Café</span>
+        <span class="pcard-skill">AI marketing &amp; ROI modeling</span>
+        <span class="pcard-go">View case study <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+    <a class="pcard" href="hm.html">
+      <div class="pcard-img t-dark"><img src="assets/brand/hm.jpg" alt="A clothing rail in a bright fashion store"></div>
+      <span class="pcard-cap">
+        <span class="pcard-top"><span class="pcard-n">04</span></span>
+        <span class="pcard-name">H&amp;M Customer Segmentation</span>
+        <span class="pcard-skill">Data analysis &amp; segmentation</span>
+        <span class="pcard-go">View case study <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+    <a class="pcard" href="earthmeal.html">
+      <div class="pcard-img t-maroon"><img src="assets/brand/earthmeal.jpg" alt="The grab some earth Earth Day pop-up with veggie quiz, plant station and build-your-own Earthmeal bar"></div>
+      <span class="pcard-cap">
+        <span class="pcard-top"><span class="pcard-n">05</span></span>
+        <span class="pcard-name">Earthmeal Earth Day</span>
+        <span class="pcard-skill">Social media &amp; live content</span>
+        <span class="pcard-go">View case study <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+  </div>
+</section>
+
+<section class="numbers">
+  <div class="num reveal"><strong class="count">1st</strong><span>of 8 teams at the Fluo case competition</span></div>
+  <div class="num reveal"><strong class="count">31.8M</strong><span>H&amp;M transactions analyzed</span></div>
+  <div class="num reveal"><strong class="count">$597K</strong><span>yearly revenue modeled for Golde</span></div>
+</section>
+
+</main>
+
+<section class="contact" id="contact">
+  <div class="contact-pin">
+    <p class="contact-pre">Still here? Good sign.</p>
+    <div class="contact-circle">
+      <span class="eyebrow">Contact</span>
+      <h2>Let's grab a <em>coffee</em>.</h2>
+      <p>There's a lot more behind every project here. I'd love to tell you the rest.</p>
+      <div class="actions">
+        <button class="btn btn-light magnetic copy" data-copy="komitla@usc.edu">Copy my email</button>
+        <a class="btn btn-outline-light" href="mailto:komitla@usc.edu">komitla@usc.edu</a>
+      </div>
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/trishakomitla/" target="_blank" rel="noopener">LinkedIn <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a href="assets/resume.pdf" target="_blank" rel="noopener">Résumé (PDF) <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>© 2026 Trisha Komitla</span>
+  <div class="links">
+    <a href="mailto:komitla@usc.edu">Email</a>
+    <a href="https://www.linkedin.com/in/trishakomitla/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="assets/resume.pdf" target="_blank" rel="noopener">Résumé</a>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
